@@ -1,0 +1,13 @@
+{
+  "weights": "yolov8_signature_model.pt (user-provided)",
+  "mAP50": 0.718485560612218,
+  "mAP50-95": 0.3758149358255575,
+  "precision": 0.7890096958005755,
+  "recall": 0.6981513770365945,
+  "per_class_mAP50-95": {
+    "signature": 0.5119799956912299,
+    "initials": 0.3729638049341693,
+    "redaction": 0.2768610809921028,
+    "date": 0.34145486168472783
+  }
+}
