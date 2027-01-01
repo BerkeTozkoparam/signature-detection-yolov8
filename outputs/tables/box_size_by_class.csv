@@ -1,0 +1,5 @@
+class,count,w_median,h_median,area_pct_median,area_pct_p95
+signature,4551,0.2768,0.0443,1.1695,3.1665
+initials,989,0.0694,0.0477,0.332,0.7924
+redaction,1912,0.0789,0.019,0.1503,1.1576
+date,570,0.123,0.0332,0.4222,0.9317

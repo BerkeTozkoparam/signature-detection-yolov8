@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signature-detection"
+version = "0.1.0"
+description = "YOLOv8 detector for signatures, initials, redactions and dates on scanned documents"
+requires-python = ">=3.10"
+dependencies = [
+    "ultralytics",
+    "opencv-python",
+    "numpy",
+    "pandas",
+    "pyyaml",
+    "scikit-learn",
+    "matplotlib",
+    "pillow",
+    "pillow-heif",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+signature-detection = "signature_detection.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

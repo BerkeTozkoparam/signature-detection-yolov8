@@ -1,0 +1,26 @@
+{
+  "raw_annotation_rows": 9215,
+  "duplicate_annotation_rows_removed": 1193,
+  "unique_boxes": 8022,
+  "images": 2765,
+  "boxes_per_image": {
+    "mean": 2.9,
+    "max": 22
+  },
+  "split_images": {
+    "train": 2180,
+    "val": 245,
+    "test": 340
+  },
+  "documents": 1896,
+  "file_extensions": {
+    ".png": 2694,
+    ".jpeg": 71
+  },
+  "class_boxes": {
+    "signature": 4551,
+    "initials": 989,
+    "redaction": 1912,
+    "date": 570
+  }
+}
